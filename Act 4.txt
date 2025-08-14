@@ -1,0 +1,17 @@
+Import 'dart:io;
+
+void main() {
+   print("Enter your name");
+   String? firstname = stdin.readLineSync();
+
+   print("Enter your lastname");
+   String? lastname = stdin.readLineSync();
+
+   print("Enter your emailAdd");
+   String? emailAdd = stdin.readLineSync();
+
+   print("firstname: ${firstname}");
+   print("lastname: ${lastname}");
+   print("emailAdd: ${emailAdd}");
+
+}
